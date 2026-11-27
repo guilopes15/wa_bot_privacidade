@@ -1,1 +1,0 @@
-# wa_bot_privacidade
